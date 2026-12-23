@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SimBox is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://simbox.app
+SimBox provides an Android‑based SMS gateway platform that lets businesses turn Android phones into programmable SMS hubs. Through a RESTful API and webhooks, users can send OTPs, alerts, and two‑way messages using SIMs they control, manage delivery via a dashboard, and scale from a free tier to paid plans. The service is offered by Secuno LLC and supports worldwide messaging with detailed analytics and compliance features.
+
+**Areas:** SMS · Android · Gateway · API · Messaging
+
+## SimBox on APIs.io
+
+Everything profiled for SimBox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simbox-app/](https://apis.io/providers/simbox-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [SimBox Account API](https://apis.io/apis/simbox-app/simbox-app-account-api/) — Credits, limits, and which key is asking.
+- [SimBox Blacklist API](https://apis.io/apis/simbox-app/simbox-app-blacklist-api/) — The account-wide never-send list. Every send is already filtered against it; this is how an integration writes to it.
+- [SimBox Campaigns API](https://apis.io/apis/simbox-app/simbox-app-campaigns-api/) — A send as a unit — pause it, stop it, or re-time it before it fires.
+- [SimBox Contacts API](https://apis.io/apis/simbox-app/simbox-app-contacts-api/) — Lists and the people on them. Unsubscribe is a state, not a deletion.
+- [SimBox Devices API](https://apis.io/apis/simbox-app/simbox-app-devices-api/) — The handsets doing the sending. Read-only: a device arrives by pairing the app, never through this API.
+- [SimBox Events API](https://apis.io/apis/simbox-app/simbox-app-events-api/) — The Events API from SimBox, for events.
+- [SimBox Messages API](https://apis.io/apis/simbox-app/simbox-app-messages-api/) — Send, and read back what happened.
+- [SimBox Meta API](https://apis.io/apis/simbox-app/simbox-app-meta-api/) — The Meta API from SimBox, for meta.
+- [SimBox Templates API](https://apis.io/apis/simbox-app/simbox-app-templates-api/) — The message bodies the customer wrote in the panel, so an integration does not ask them to write the same text twice.
+- [SimBox USSD API](https://apis.io/apis/simbox-app/simbox-app-ussd-api/) — Dial a network code on a handset and read the answer.
+- [SimBox Webhooks API](https://apis.io/apis/simbox-app/simbox-app-webhooks-api/) — Manage your own endpoints. The events they receive are in the `webhooks` section of this document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Simbox App Webhooks](https://apis.io/asyncapis/simbox-app/simbox-app-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SimBox Agentic Access](https://apis.io/agentic-access/simbox-app/simbox-app-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/simbox-app/simbox-app-account/)
+- [Campaign](https://apis.io/schemas/simbox-app/simbox-app-campaign/)
+- [Message](https://apis.io/schemas/simbox-app/simbox-app-message/)
+- [Preferences](https://apis.io/schemas/simbox-app/simbox-app-preferences/)
+- [Subscription](https://apis.io/schemas/simbox-app/simbox-app-subscription/)
+- [Webhook](https://apis.io/schemas/simbox-app/simbox-app-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Simbox App Context](https://apis.io/jsonld/simbox-app/simbox-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SimBox API Rules](https://apis.io/rules/simbox-app/simbox-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SimBox Authentication](https://apis.io/security/simbox-app/simbox-app-authentication/)
+- [SimBox Domain Security](https://apis.io/security/simbox-app/simbox-app-domain-security/)
+- [SimBox Trust Center](https://apis.io/security/simbox-app/simbox-app-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://simbox.app)
+- [Documentation](https://simbox.app/docs/getting-started)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.30.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 70.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 6.4 |
+
+**Agent readiness 57.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 13.3** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simbox-app/](https://apis.io/providers/simbox-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SimBox: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simbox-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
